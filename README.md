@@ -18,7 +18,7 @@ Version 1.1 was updated with Max 9 (the RNBO patch needs RNBO). Version 1.0 was 
 [About](#About)  
 [Max/MSP Abstraction](https://github.com/guaguanco127/br.whammy/tree/main/MaxMSP%20Abstraction) To use as an abstraction within Max/MSP  
 [Max/MSP RNBO for External or VST](https://github.com/guaguanco127/br.whammy/tree/main/RNBO%20Patchers%20for%20External%20or%20VST) To build your own Max external, or a VST or AU audio plugin (needs RNBO)  
-[Ableton Max for Live Device](https://github.com/guaguanco127/br.whammy/tree/main/Ableton%20Max%20For%20Live) To use inside of Ableton Suite  
+[Ableton Max for Live Device](https://github.com/guaguanco127/br.whammy/tree/main/Ableton%20Max%20For%20Live) To use inside Ableton Live Suite  
 
 **Max for Live note:** if Live's audio engine is off (no audio output device chosen, an orange bar at the bottom of Live), the device opens with its controls at 0 or their lowest value. Turn audio on and they jump to their default values by themselves.
 
